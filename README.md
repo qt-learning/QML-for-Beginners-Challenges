@@ -58,7 +58,7 @@ Explore data presentation and manipulation using Qt's Model-View-Delegate archit
 
 Apply best practices and design patterns to create maintainable, efficient QML applications.
 
-#### [QML Fluid Elements and Animations Challenge](../../tree/Animations-with-QML)
+#### [QML Fluid Elements and Animations Challenge](../../tree/Animation-with-QML)
 
 Explore fluid UI design and animations by using states, transitions, and animations in QML.
 
@@ -135,7 +135,7 @@ You can follow the links below to access the specific branches for each challeng
 
 - [QML Best Practice Challenge](../../tree/QML-Best-Practice)
 
-- [QML Fluid Elements and Animations Challenge](../../tree/Animations-with-QML)
+- [QML Fluid Elements and Animations Challenge](../../tree/Animation-with-QML)
 
 - [QML Debugging Basics with Qt Creator Challenge](../../tree/QML-Debugging-Qt-Creator)
 
